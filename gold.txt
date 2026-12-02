@@ -1,0 +1,218 @@
+invalid query
+ERROR
+select avg(passenger_count), max(passenger_counT) from /taxi.json (/scratch) where total_amount between -5 and 15.72;
+ERROR
+select avg(passenger_count)   from /missing.json ( /scratch) WHERE total_amount between -5 AND 15.72;
+ERROR
+select avg(passenger_count) from /taxi.json (/missing) WHERE total_amount between -5 AND 15.72;
+ERROR
+select avg(passenger_count) from /taxi.json (/scratch) WHERE total_amount between -5 AND 15.72
+ERROR
+select avg(passenger_count) from /taxi.json (/scratch) WHERE total_amount = -5 AND 15.72
+ERROR
+select avg(passenger_count), from /taxi.json (/scratch) WHERE total_amount = -5 AND 15.72;
+ERROR
+select avg(passenger_count) from /taxi.json (/scratch) WHERE total_amount between -5;
+ERROR
+select avg(tpep_pickup_datetime) from /taxi.json (/scratch) WHERE total_amount = 10;
+ERROR
+select avg(passenger_count)   from /taxi.json ( /scratch) WHERE total_amount between -5 AND 15.72;
+1.21
+select avg(passenger_count), max(passenger_count) from /taxi.json (/scratch) where total_amount between -5 and 15.72;
+1.21 8.00
+select min(mta_tax) from /taxi.json (/scratch) where total_amount between -12.0 and 0.0;
+-0.50
+select sum(mta_tax) from ../taxi.json (scratch) where total_amount = 120;
+16.00
+select max(trip_distance) from ../taxi.json (scratch) where total_amount between 100 and 200;
+36610.27
+select sum(VendorID) from /taxi.json (/scratch) where total_amount between 10 and 11;
+342784.00
+select max(PULocationID) from /taxi.json (/scratch) where total_amount = 15.86;
+263.00
+select avg(fare_amount) from /taxi.json (/scratch) where total_amount between 20 and 30;
+16.77
+select min(trip_distance) from /taxi.json (/scratch) where total_amount between 100 and 150;
+0.00
+select avg(passenger_count) from /taxi.json (/scratch) where total_amount between 30 and 40;
+1.22
+select sum(Airport_fee) from /taxi.json (/scratch) where total_amount between 60 and 90;
+726657.75
+select max(congestion_surcharge) from /taxi.json (/scratch) where total_amount between 5 and 6;
+2.50
+select sum(tip_amount), avg(trip_distance), min(fare_amount), max(tolls_amount) from /taxi.json (/scratch) where total_amount between 40 and 45.5;
+1715133.26 10.09 0.00 33.13
+select min(tip_amount), max(tip_amount), avg(tip_amount), sum(tip_amount) from /taxi.json (/scratch) where total_amount between 25 and 26;
+0.00 25.00 2.33 1021892.84
+SELECT SUM(extra) FROM /taxi.json (/scratch) WHERE total_amount BETWEEN 12 AND 14;
+882875.00
+SeLeCt Avg(mta_tax), mAx(improvement_surcharge) FrOm /taxi.json (/scratch) wHeRe total_amount bEtWeEn 7 aNd 9;
+0.49 1.00
+select avg(tip_amount),max(fare_amount) from /taxi.json (/scratch) where total_amount between 50 and 51;
+2.61 59.40
+select avg(  tip_amount  ) ,  max(  fare_amount  ) from /taxi.json (/scratch) where total_amount between 50 and 51  ;
+2.61 59.40
+select	sum(cbd_congestion_fee)	from	/taxi.json	(	/scratch	)	where	total_amount	=	21.5;
+2064.75
+   select min(DOLocationID) from /taxi.json (/scratch) where total_amount = 15.86;   
+4.00
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount = 15;
+142142.58
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount = 15.0;
+142142.58
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount = 15.00;
+142142.58
+select sum(tip_amount), avg(tip_amount) from /taxi.json (/scratch) where total_amount between 15.86 and 15.86;
+2918.88 1.01
+select max(fare_amount), sum(extra) from /taxi.json (/scratch) where total_amount = -2560.2;
+-2555.20 -1.00
+select avg(tip_amount), min(fare_amount), max(fare_amount), sum(trip_distance) from /taxi.json (/scratch) where total_amount = 9999;
+0.00 0.00 0.00 0.00
+select sum(tip_amount), max(fare_amount) from /taxi.json (/scratch) where total_amount between 3000 and 4000;
+0.00 0.00
+select sum(tip_amount), min(fare_amount) from /taxi.json (/scratch) where total_amount between 20 and 10;
+0.00 0.00
+select min(total_amount), max(total_amount) from /taxi.json (/scratch) where total_amount between -3000 and 3000;
+-2560.20 2560.20
+select max(trip_distance), avg(passenger_count) from /taxi.json (/scratch) where total_amount between -3000 and 3000;
+328522.20 1.24
+select sum(fare_amount), avg(tip_amount) from /taxi.json (/scratch) where total_amount between -2600 and -0.01;
+-2408593.79 -0.02
+select avg(fare_amount), avg(total_amount) from /taxi.json (/scratch) where total_amount between -2600 and -0.01;
+-23.29 -29.36
+select avg(extra), min(mta_tax) from /taxi.json (/scratch) where total_amount between -20 and -5;
+-0.83 -0.50
+select count(tip_amount) from /taxi.json (/scratch) where total_amount between 10 and 20;
+ERROR
+select median(tip_amount) from /taxi.json (/scratch) where total_amount between 10 and 20;
+ERROR
+select * from /taxi.json (/scratch) where total_amount between 10 and 20;
+ERROR
+select avg(max(tip_amount)) from /taxi.json (/scratch) where total_amount between 10 and 20;
+ERROR
+select sum(tip_amount + 1) from /taxi.json (/scratch) where total_amount between 10 and 20;
+ERROR
+select avg tip_amount from /taxi.json (/scratch) where total_amount between 10 and 20;
+ERROR
+select from /taxi.json (/scratch) where total_amount between 10 and 20;
+ERROR
+select avg(Tip_amount) from /taxi.json (/scratch) where total_amount between 10 and 20;
+ERROR
+select avg(foo) from /taxi.json (/scratch) where total_amount between 10 and 20;
+ERROR
+select sum(store_and_fwd_flag) from /taxi.json (/scratch) where total_amount between 10 and 20;
+ERROR
+select max(tpep_dropoff_datetime) from /taxi.json (/scratch) where total_amount between 10 and 20;
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch) where fare_amount between 1 and 2;
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch) where TOTAL_AMOUNT = 15.86;
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch) where total_amount > 15;
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch) where total_amount < 15;
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch) where total_amount >= 15;
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch) where total_amount != 15;
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch) where total_amount <> 15;
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch) where total_amount in (15, 16);
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch) where total_amount = 15 and total_amount = 16;
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch) where total_amount between 10 and 20 or total_amount = 5;
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch) where total_amount = abc;
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch) where total_amount = '15.86';
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch) where total_amount between 1 and abc;
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch) where total_amount between 1 and ;
+ERROR
+select avg(tip_amount) where total_amount between 10 and 20;
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch);
+ERROR
+select avg(tip_amount) from /taxi.json /scratch where total_amount between 10 and 20;
+ERROR
+select avg(tip_amount) from /taxi.json () where total_amount between 10 and 20;
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch) where total_amount between 10 and 20; drop table taxi;
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch) where total_amount between 10 and 20;;
+ERROR
+selectavg(tip_amount) from /taxi.json (/scratch) where total_amount between 10 and 20;
+ERROR
+select avg(tip_amount) from /taxi.json (/scratch) wheretotal_amount between 10 and 20;
+ERROR
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount between 15 and 15;
+142142.58
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount = 14.99;
+3860.25
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount = 15.01;
+29349.39
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount between 14.99 and 15;
+146002.83
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount between 15 and 15.01;
+171491.97
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount between 14.99 and 15.01;
+175352.22
+select sum(extra) from /taxi.json (/scratch) where total_amount between -5 and -20;
+0.00
+select sum(fare_amount), avg(trip_distance), avg(tolls_amount) from /taxi.json (/scratch) where total_amount = 7.86;
+1375.20 0.91 0.01
+select avg(passenger_count), sum(passenger_count), min(passenger_count), max(passenger_count), sum(fare_amount) from /taxi.json (/scratch) where total_amount = 7.86;
+0.00 0.00 0.00 0.00 1375.20
+select sum(tip_amount), avg(foo) from /taxi.json (/scratch) where total_amount = 15;
+ERROR
+select sum(fare_amount), max(store_and_fwd_flag) from /taxi.json (/scratch) where total_amount = 15;
+ERROR
+SELECT SUM(fare_amount) FROM /taxi.json (/scratch) WHERE total_amount = 15;
+142142.58
+select sum(fare_amount)from /taxi.json(/scratch)where total_amount=15;
+142142.58
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount = 15 ;  
+142142.58
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount between10 and 20;
+ERROR
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount between 10 and20;
+ERROR
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount = 15.;
+ERROR
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount = .5;
+ERROR
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount = +15;
+ERROR
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount = 1e2;
+ERROR
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount = - 15;
+ERROR
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount = 15.001;
+142142.58
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount = 15.004;
+142142.58
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount = 15.006;
+29349.39
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount between 14.996 and 15.004;
+142142.58
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount = 015;
+142142.58
+select sum(fare_amount) from /taxi.json (/scratch) where total_amount = -0;
+2217.39
+select sum(tip_amount), sum(tip_amount) from /taxi.json (/scratch) where total_amount = 15;
+20125.81 20125.81
+select sum() from /taxi.json (/scratch) where total_amount = 15;
+ERROR
+select sum(fare_amount) from /TAXI.json (/scratch) where total_amount = 15;
+ERROR
+select avg(VendorID), avg(RatecodeID), avg(payment_type) from /taxi.json (/scratch) where total_amount between -3000 and 3000;
+1.87 5.49 0.86
+select sum(fare_amount), sum(tip_amount), sum(trip_distance) from /taxi.json (/scratch) where total_amount between -3000 and 3000;
+316162860.43 41453526.68 88763913.20
+select avg(extra), avg(fare_amount) from /taxi.json (/scratch) where total_amount = -5.5;
+-1.00 -3.01
+
+ERROR
